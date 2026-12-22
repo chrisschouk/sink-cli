@@ -37,8 +37,7 @@ export function CtaPanel() {
       </div>
 
       <footer className="footer dim">
-        Part of <a href="https://totalaudiopromo.com">Total Audio Promo</a> · Built by{' '}
-        <a href="https://x.com/chrisschouk">Chris Schofield</a> · Fictional demo data
+        Built by <a href="https://totalaudiopromo.com">Total Audio Promo</a> · Fictional demo data
       </footer>
     </section>
   )
