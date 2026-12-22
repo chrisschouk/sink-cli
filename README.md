@@ -262,9 +262,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for dev setup, code style, and PR guideli
 
 See [CHANGELOG.md](CHANGELOG.md) for release history.
 
-## More from me
+## More from us
 
-I'm [Chris Schofield](https://github.com/chrisschouk). I work in music PR and radio plugging in Brighton, and I build the tools I need for it.
+datasink is made by [Total Audio Promo](https://totalaudiopromo.com). We build tools for promoting music.
 
 | Project | What it does |
 | --- | --- |
@@ -275,7 +275,7 @@ I'm [Chris Schofield](https://github.com/chrisschouk). I work in music PR and ra
 | [podflow](https://github.com/chrisschouk/podflow) | Podcast digests and guest research |
 | [audx](https://github.com/chrisschouk/audx) | Terminal DAW with Ableton export |
 
-Questions or bugs: open an issue, or find me on [X](https://x.com/chrisschouk).
+Questions or bugs: open an issue.
 
 ## Licence
 

@@ -6,7 +6,7 @@ Checked before writing: on 8 October 2026 the datasink.dev demo ran in a browser
 
 ## X
 
-I built datasink to clean up contact lists.
+We built datasink to clean up contact lists.
 
 It fixes email typos, checks each address has a working mail server, and merges duplicates. Your file stays in your browser.
 
@@ -16,7 +16,7 @@ https://datasink.dev
 
 ## LinkedIn
 
-I built a tool for cleaning up contact lists, and you can use it in your browser.
+We built a tool for cleaning up contact lists, and you can use it in your browser.
 
 It's called datasink. Drop in a CSV or spreadsheet and it fixes typos in email addresses, checks each one has a working mail server, and merges duplicates. Your file never leaves your machine. The only thing that goes out is each domain name, for the mail server check.
 
